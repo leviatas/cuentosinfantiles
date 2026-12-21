@@ -18,7 +18,7 @@ publicado con un túnel de Cloudflare). Textos de UI en español rioplatense.
   aprendiz de Cacu; Lila es su amiga. Último: cap. 200.
   Didi: capítulos con emoji, tono más emotivo, sin moraleja explícita; Pipa es "ella"
   (bajita, escribe con faltas; nunca describirla como gorda ni redonda; lo mismo en Amelia), Cacu es "Fideo" del Pueblo Gris. Desde el 121, cuentos autoconclusivos
-  y divertidos. Último: cap. 135.
+  y divertidos. Último: cap. 150.
 - `server.js`: sirve `dist/` con fallback a `index.html` para las rutas del SPA.
 - Preferencias (tema, letra, mayúsculas) en localStorage con try/catch.
 - Último cuento de cada nena (`src/progress.js`): localStorage + `GET/PUT /api/progress`
