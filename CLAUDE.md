@@ -11,14 +11,21 @@ publicado con un túnel de Cloudflare). Textos de UI en español rioplatense.
   El `html` sólo contiene `<strong>`, `<em>` y `<br>` (lo limpia `scripts/extract.py`).
 - Capítulos nuevos: texto plano en `cuentos/<libro>/parte-N/NNN-titulo.txt`, se suman
   con `python3 scripts/add_chapters.py <libro>` (formato en el docstring del script).
-  Amelia: ~1000 palabras por capítulo; cada capítulo cierra con una moraleja
+  Amelia: cada capítulo cierra con una moraleja
   (`~ Moraleja: ...`). Hasta el cap. 180, cada martes a las cuatro Cacu hacía un plan
   numerado (el último fue el 406) y terminaba en el tacho reservado; desde el 181 los
   cuentos tratan de otras cosas y NO incluyen el plan de los martes. Mora es la
   aprendiz de Cacu; Lila es su amiga. Último: cap. 200.
+  Todo cuento nuevo (los dos libros): 1000 palabras como MÁXIMO, según el conteo del script.
   Didi: capítulos con emoji, tono más emotivo, sin moraleja explícita; Pipa es "ella"
-  (bajita, escribe con faltas; nunca describirla como gorda ni redonda; lo mismo en Amelia), Cacu es "Fideo" del Pueblo Gris. Desde el 121, cuentos autoconclusivos
-  y divertidos. Último: cap. 150.
+  (bajita, escribe con faltas; nunca describirla como gorda ni redonda; lo mismo en Amelia), Cacu es "Fideo" del Pueblo Gris. Del 121 al 136, cuentos autoconclusivos
+  y divertidos. Desde el 137 (parte 12, "Villanos en serio") Cacu y Pipa son villanos 100% en
+  serio y los cuentos se centran en sus maldades y sus peleas con las Superlabubus: a veces
+  ganan, nunca se vuelven buenos ni se reconcilian al final. La excusa: a Cacu le faltó la
+  aceituna de la pizza (se la comió Pipa, se descubre en el 145; por el artículo 4 del
+  Reglamento Universal del Villano quedan "villanos por dos"). Viven en la guarida de las
+  mil goteras (el colador gigante de Bostezón) con Michi, el cactus. El 145 termina con un
+  plan secreto tapado con una sábana, "con un bolcán". Último: cap. 145.
 - `server.js`: sirve `dist/` con fallback a `index.html` para las rutas del SPA.
 - Preferencias (tema, letra, mayúsculas) en localStorage con try/catch.
 - Último cuento de cada nena (`src/progress.js`): localStorage + `GET/PUT /api/progress`
