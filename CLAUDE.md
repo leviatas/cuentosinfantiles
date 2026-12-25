@@ -15,7 +15,7 @@ publicado con un túnel de Cloudflare). Textos de UI en español rioplatense.
   (`~ Moraleja: ...`). Hasta el cap. 180, cada martes a las cuatro Cacu hacía un plan
   numerado (el último fue el 406) y terminaba en el tacho reservado; desde el 181 los
   cuentos tratan de otras cosas y NO incluyen el plan de los martes. Mora es la
-  aprendiz de Cacu; Lila es su amiga. Último: cap. 200.
+  aprendiz de Cacu; Lila es su amiga. Último: cap. 205.
   Todo cuento nuevo (los dos libros): 1000 palabras como MÁXIMO, según el conteo del script.
   Didi: capítulos con emoji, tono más emotivo, sin moraleja explícita; Pipa es "ella"
   (bajita, escribe con faltas; nunca describirla como gorda ni redonda; lo mismo en Amelia), Cacu es "Fideo" del Pueblo Gris. Del 121 al 136, cuentos autoconclusivos
