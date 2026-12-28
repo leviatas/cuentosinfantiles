@@ -16,7 +16,7 @@ Fueron al bosque el lunes a la mañana. Bob llevaba un mapa. Coco, una soga. Blu
 
 —Ninguno se corta —dijo Bob—. Lo sacamos con raíz y todo, y después de las fiestas lo volvemos a plantar.
 
-El pino de la loma era altísimo. Tan alto que Blue tuvo que volar un rato largo para llegar a la punta.
+El pino de la loma era altísimo.
 
 Pancho lo desenterró con las patas, despacito, sin romper ni una raíz. Princesita lo levantó con la mente. Y Bostezo, el gigante, que se había despertado temprano por primera vez en su vida, lo llevó en brazos hasta la plaza, como si fuera un bebé verde.
 
@@ -40,7 +40,7 @@ Viole quería ponerle nidos, para que los pájaros pasaran la Navidad calentitos
 
 Bob quería ponerle luces que cambiaran de color con la música, conectadas a un tablero con cuarenta botones.
 
-Princesita quería que todo fuera rosa. Todo. Las guirnaldas, las luces, las bolitas, la estrella.
+Princesita quería que todo fuera rosa. Todo.
 
 BIP-8 quería ponerse él mismo en la punta, en lugar de la estrella, porque "detecto que brillo más".
 
@@ -90,7 +90,7 @@ Cacu sonrió.
 
 ---
 
-Al otro día, Cacu juntó a todos en la plaza. Se subió a un banco, para que lo vieran (aunque no hacía falta, porque igual era el más alto).
+Al otro día, Cacu juntó a todos en la plaza.
 
 —Vamos a desarmar todo —dijo— y a empezar de nuevo. Con una regla.
 
